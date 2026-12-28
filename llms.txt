@@ -26,6 +26,7 @@ The application is hosted under `/Learn-Norwegian/`. The app is created and main
 - [Food directory](https://myg-1107.github.io/Tiruvanamalai/food/): cuisine and dietary discovery with direct confirmation notes.
 - [Local essentials](https://myg-1107.github.io/Tiruvanamalai/essentials/): emergency, transport, health and public-service links.
 - [Live Long-Term guide](https://myg-1107.github.io/Tiruvanamalai/live-long-term/): general orientation for international residents; not legal advice.
+- [About and editorial policy](https://myg-1107.github.io/Tiruvanamalai/about/): maintainer identity, source hierarchy, verification labels, freshness policy and correction process.
 - [Project llms.txt](https://myg-1107.github.io/Tiruvanamalai/llms.txt): focused page map, entity definitions and verification conventions.
 - [Source repository](https://github.com/MYG-1107/Tiruvanamalai): static website source and maintenance records.
 - [Maintainer profile](https://mallarapuyaswanth.me/): Mallarapu Yaswanth; [GitHub profile](https://github.com/MYG-1107).
