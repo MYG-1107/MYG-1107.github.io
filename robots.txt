@@ -7,30 +7,39 @@ Allow: /
 User-agent: OAI-SearchBot
 Disallow: /
 Allow: /Learn-Norwegian/
+Allow: /Tiruvanamalai/
 
 User-agent: ChatGPT-User
 Disallow: /
 Allow: /Learn-Norwegian/
+Allow: /Tiruvanamalai/
 
 User-agent: GPTBot
 Disallow: /Learn-Norwegian/
+Disallow: /Tiruvanamalai/
 
 User-agent: PerplexityBot
 Disallow: /
 Allow: /Learn-Norwegian/
+Allow: /Tiruvanamalai/
 
 User-agent: Claude-SearchBot
 Disallow: /
 Allow: /Learn-Norwegian/
+Allow: /Tiruvanamalai/
 
 User-agent: Claude-User
 Disallow: /
 Allow: /Learn-Norwegian/
+Allow: /Tiruvanamalai/
 
 User-agent: ClaudeBot
 Disallow: /Learn-Norwegian/
+Disallow: /Tiruvanamalai/
 
 User-agent: Google-Extended
 Disallow: /Learn-Norwegian/
+Disallow: /Tiruvanamalai/
 
 Sitemap: https://myg-1107.github.io/Learn-Norwegian/sitemap.xml
+Sitemap: https://myg-1107.github.io/Tiruvanamalai/sitemap.xml
