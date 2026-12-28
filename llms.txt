@@ -16,6 +16,9 @@ The application is hosted under `/Learn-Norwegian/`. The app is created and main
 > An independent, static visitor guide to Tiruvannamalai, Tamil Nadu, India, for temple pilgrims, Girivalam walkers, spiritual visitors, regional travelers and international long-term residents. It is not operated by the temple, district administration, tourism department, transport operators or immigration authorities.
 
 - [Tiruvannamalai Guide homepage](https://myg-1107.github.io/Tiruvanamalai/): overview, visitor planning and landmark orientation.
+- [Tiruvannamalai trip planner](https://myg-1107.github.io/Tiruvanamalai/plan-your-trip/): flexible one, two and three day visit planning.
+- [Tiruvannamalai for international visitors](https://myg-1107.github.io/Tiruvanamalai/international-visitors/): overseas arrival, accommodation, official immigration sources, connectivity and visitor preparation.
+- [Tiruvannamalai travel and visitor services](https://myg-1107.github.io/Tiruvanamalai/visitor-services/): category discovery for local transport, hotels, restaurants, healthcare and daily services.
 - [Girivalam live map](https://myg-1107.github.io/Tiruvanamalai/girivalam/): browser GPS tracker and route orientation; not official navigation.
 - [Girivalam readiness guide](https://myg-1107.github.io/Tiruvanamalai/girivalam/guide.html): approximately 14 km circuit, Ashta Lingam sequence, readiness and safety notes.
 - [Temple and ashram etiquette](https://myg-1107.github.io/Tiruvanamalai/temple-etiquette/): darshan verification and respectful visiting guidance.
