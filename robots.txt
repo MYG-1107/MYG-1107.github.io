@@ -1,0 +1,31 @@
+# Origin-level policy for project site /Learn-Norwegian/.
+# Keep this file in the MYG-1107/MYG-1107.github.io repository root.
+# Search/retrieval bots are allowed; selected model-training crawlers are restricted.
+User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /Learn-Norwegian/
+
+User-agent: ChatGPT-User
+Allow: /Learn-Norwegian/
+
+User-agent: GPTBot
+Disallow: /Learn-Norwegian/
+
+User-agent: PerplexityBot
+Allow: /Learn-Norwegian/
+
+User-agent: Claude-SearchBot
+Allow: /Learn-Norwegian/
+
+User-agent: Claude-User
+Allow: /Learn-Norwegian/
+
+User-agent: ClaudeBot
+Disallow: /Learn-Norwegian/
+
+User-agent: Google-Extended
+Allow: /Learn-Norwegian/
+
+Sitemap: https://myg-1107.github.io/Learn-Norwegian/sitemap.xml
