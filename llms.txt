@@ -1,0 +1,13 @@
+# Learn Norwegian
+
+> A free beginner-focused web app for English-speaking learners of Norwegian Bokmål, published as a GitHub Pages project site.
+
+The application is hosted under `/Learn-Norwegian/`. The app is created and maintained by Mallarapu Yaswanth. Its core HTML learning content is publicly accessible; interactive sentence translation and live weather depend on third-party services, while flashcard and quiz progress is stored in the current browser.
+
+## Project
+
+- [Learn Norwegian homepage](https://myg-1107.github.io/Learn-Norwegian/): overview and sentence practice.
+- [Project llms.txt](https://myg-1107.github.io/Learn-Norwegian/llms.txt): curated description of this application and its main pages.
+- [Source repository](https://github.com/MYG-1107/Learn-Norwegian): static HTML, CSS and JavaScript.
+- [Maintainer portfolio](https://mallarapuyaswanth.me/): Mallarapu Yaswanth.
+
