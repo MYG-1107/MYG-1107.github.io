@@ -1,6 +1,6 @@
-# Origin-level crawler policy for the Learn Norwegian project path.
-# Search and user-directed retrieval can access the public learning app.
-# Model-training crawlers are restricted on this path.
+# Origin-level crawler policy for GitHub Pages project paths on myg-1107.github.io.
+# Search and user-requested retrieval are allowed for the selected public projects.
+# Model-training crawler access is controlled separately per project path.
 User-agent: *
 Allow: /
 
@@ -19,6 +19,11 @@ Disallow: /Learn-Norwegian/
 Disallow: /Tiruvanamalai/
 
 User-agent: PerplexityBot
+Disallow: /
+Allow: /Learn-Norwegian/
+Allow: /Tiruvanamalai/
+
+User-agent: Perplexity-User
 Disallow: /
 Allow: /Learn-Norwegian/
 Allow: /Tiruvanamalai/
