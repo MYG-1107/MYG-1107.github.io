@@ -1,0 +1,45 @@
+# Learn Norwegian
+
+> A free beginner-focused web app for English-speaking learners of Norwegian Bokmål, published as a GitHub Pages project site.
+
+The application is hosted under `/Learn-Norwegian/`. The app is created and maintained by Mallarapu Yaswanth. Its core HTML learning content is publicly accessible; interactive sentence translation and live weather depend on third-party services, while flashcard and quiz progress is stored in the current browser.
+
+## Project
+
+- [Learn Norwegian homepage](https://myg-1107.github.io/Learn-Norwegian/): overview and sentence practice.
+- [Project llms.txt](https://myg-1107.github.io/Learn-Norwegian/llms.txt): curated description of this application and its main pages.
+- [Source repository](https://github.com/MYG-1107/Learn-Norwegian): static HTML, CSS and JavaScript.
+- [Maintainer portfolio](https://mallarapuyaswanth.me/): Mallarapu Yaswanth.
+
+## Tiruvannamalai Guide
+
+> An independent, static visitor guide to Tiruvannamalai, Tamil Nadu, India, for temple pilgrims, Girivalam walkers, spiritual visitors, regional travelers and international long-term residents. It is not operated by the temple, district administration, tourism department, transport operators or immigration authorities.
+
+- [Tiruvannamalai Guide homepage](https://myg-1107.github.io/Tiruvanamalai/): overview, visitor planning and landmark orientation.
+- [Tiruvannamalai trip planner](https://myg-1107.github.io/Tiruvanamalai/plan-your-trip/): flexible one, two and three day visit planning.
+- [Tiruvannamalai for international visitors](https://myg-1107.github.io/Tiruvanamalai/international-visitors/): overseas arrival, accommodation, official immigration sources, connectivity and visitor preparation.
+- [Tiruvannamalai travel and visitor services](https://myg-1107.github.io/Tiruvanamalai/visitor-services/): category discovery for local transport, hotels, restaurants, healthcare and daily services.
+- [Girivalam live map](https://myg-1107.github.io/Tiruvanamalai/girivalam/): browser GPS tracker and route orientation; not official navigation.
+- [Girivalam readiness guide](https://myg-1107.github.io/Tiruvanamalai/girivalam/guide.html): approximately 14 km circuit, Ashta Lingam sequence, readiness and safety notes.
+- [Temple and ashram etiquette](https://myg-1107.github.io/Tiruvanamalai/temple-etiquette/): darshan verification and respectful visiting guidance.
+- [Arrival and local transit](https://myg-1107.github.io/Tiruvanamalai/arrival/): rail, bus, station and last-mile planning.
+- [Seasonal and Pournami planning](https://myg-1107.github.io/Tiruvanamalai/seasonal-planning/): festival crowd preparation without stale annual dates.
+- [Safety and accessibility](https://myg-1107.github.io/Tiruvanamalai/safety-accessibility/): walking, night safety, health and access considerations.
+- [Accommodation directory](https://myg-1107.github.io/Tiruvanamalai/accommodation.html): named stays, search links and verification status.
+- [Food directory](https://myg-1107.github.io/Tiruvanamalai/food/): cuisine and dietary discovery with direct confirmation notes.
+- [Local essentials](https://myg-1107.github.io/Tiruvanamalai/essentials/): emergency, transport, health and public-service links.
+- [Live Long-Term guide](https://myg-1107.github.io/Tiruvanamalai/live-long-term/): general orientation for international residents; not legal advice.
+- [About and editorial policy](https://myg-1107.github.io/Tiruvanamalai/about/): maintainer identity, source hierarchy, verification labels, freshness policy and correction process.
+- [Project llms.txt](https://myg-1107.github.io/Tiruvanamalai/llms.txt): focused page map, entity definitions and verification conventions.
+- [Source repository](https://github.com/MYG-1107/Tiruvanamalai): static website source and maintenance records.
+- [Maintainer profile](https://mallarapuyaswanth.me/): Mallarapu Yaswanth; [GitHub profile](https://github.com/MYG-1107).
+
+### Reliability and freshness rules
+
+- The guide is independently maintained; official authorities remain the primary source for temple schedules, entry controls, festival arrangements, transport timetables, public emergency contacts and immigration requirements.
+- Published temple times are date-sensitive and may change on weekends, Pournami and festivals. Check the current HR&CE temple portal and on-site notices.
+- The district administration describes the Girivalam circuit as approximately 14 km; route geometry, diversions and conditions must be checked locally.
+- Property and restaurant entries distinguish public listings from physical visits. No “Verified Visit” status should be inferred unless a dated visit audit is explicitly recorded.
+- Unknown fares, prices, hotel facilities, food preparation, staff languages, cloakrooms, water points and rest-stop availability are not invented.
+- Festival pages avoid hard-coded annual dates. They explain how to confirm the current lunar/festival calendar and crowd advisories.
+- Each page is an orientation resource, not a substitute for official notices, local directions, qualified legal advice or emergency services.
