@@ -15,6 +15,15 @@ The application is hosted under `/Learn-Norwegian/`. The app is created and main
 
 > An independent, static visitor guide to Tiruvannamalai, Tamil Nadu, India, for temple pilgrims, Girivalam walkers, spiritual visitors, regional travelers and international long-term residents. It is not operated by the temple, district administration, tourism department, transport operators or immigration authorities.
 
+### Six visitor search journeys
+
+- [Girivalam route and Arunachala pilgrimage](https://myg-1107.github.io/Tiruvanamalai/girivalam/guide.html): approximately 14 km public-road circuit, traditional clockwise walk and Ashta Lingam sequence, with preparation and safety context.
+- [Hotels near Arunachaleswarar Temple](https://myg-1107.github.io/Tiruvanamalai/accommodation.html): compare stay types and walking routes from the exact property address to temple entrances; verify current availability and amenities directly.
+- [Vegetarian restaurants and local food](https://myg-1107.github.io/Tiruvanamalai/food/): South Indian tiffin, vegetarian meals, Telugu/Andhra and North Indian discovery, Jain and Satvik searches; confirm ingredients and kitchen practices.
+- [Chennai to Tiruvannamalai travel](https://myg-1107.github.io/Tiruvanamalai/arrival/): official rail and bus links, road options, approximate district airport reference and last-mile planning.
+- [Pournami and Karthigai Deepam planning](https://myg-1107.github.io/Tiruvanamalai/seasonal-planning/): monthly full-moon planning and annual festival preparation; always check current-year official notices.
+- [International visitor guide](https://myg-1107.github.io/Tiruvanamalai/international-visitors/): Chennai onward journey, official e-Visa/e-Arrival resources, e-FRRO, accommodation questions and local preparation.
+
 - [Tiruvannamalai Guide homepage](https://myg-1107.github.io/Tiruvanamalai/): overview, visitor planning and landmark orientation.
 - [Tiruvannamalai 360-degree street-view explorer](https://myg-1107.github.io/Tiruvanamalai/street-view/): locally hosted real panorama photographs; viewpoints appear only when original imagery is published, and the viewer is not live navigation.
 - [Tiruvannamalai trip planner](https://myg-1107.github.io/Tiruvanamalai/plan-your-trip/): flexible one, two and three day visit planning.
